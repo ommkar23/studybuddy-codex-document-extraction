@@ -1,0 +1,3 @@
+display_name: StudyBuddy Codex Extraction
+short_description: Human-in-the-loop Codex workflow for reviewed StudyBuddy bundle creation.
+default_prompt: Use this skill to render a PDF, extract page JSON from images, validate and crop artifacts, run deterministic and LLM-as-judge verification, correct bounded failures, and package a frozen StudyBuddy bundle zip.

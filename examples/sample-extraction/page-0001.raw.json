@@ -1,0 +1,33 @@
+{
+  "document_id": "sample",
+  "page": 1,
+  "reading_order": ["t1", "v1", "c1"],
+  "text_blocks": [
+    {
+      "local_id": "t1",
+      "kind": "text",
+      "text": "Anatomical position is the standard reference position.",
+      "bbox": [80, 80, 900, 160],
+      "confidence": 0.96
+    },
+    {
+      "local_id": "c1",
+      "kind": "caption",
+      "text": "Fig. 1.1 Anatomical position.",
+      "bbox": [120, 760, 780, 810],
+      "confidence": 0.92
+    }
+  ],
+  "visuals": [
+    {
+      "local_id": "v1",
+      "kind": "figure",
+      "bbox": [120, 190, 780, 740],
+      "caption_local_id": "c1",
+      "caption": "Fig. 1.1 Anatomical position.",
+      "description": "A standing human figure in anatomical position.",
+      "confidence": 0.88
+    }
+  ],
+  "warnings": []
+}

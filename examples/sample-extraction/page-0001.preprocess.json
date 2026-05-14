@@ -1,0 +1,10 @@
+{
+  "document_id": "sample",
+  "page_number": 1,
+  "page_image_path": "pages/page-0001.png",
+  "llm_input_path": "llm_input/page-0001.jpg",
+  "pdf_width": 400.0,
+  "pdf_height": 600.0,
+  "image_width": 1000,
+  "image_height": 1500
+}

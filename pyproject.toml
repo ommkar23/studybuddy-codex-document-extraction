@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "studybuddy-codex-document-extraction"
+version = "0.1.0"
+description = "Local Codex-assisted document extraction harness for StudyBuddy bundles"
+requires-python = ">=3.12"
+dependencies = [
+  "pydantic>=2.8.0",
+  "pymupdf>=1.24.0",
+  "pillow>=10.4.0",
+  "orjson>=3.10.0"
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.3.0",
+  "ruff>=0.6.0"
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
